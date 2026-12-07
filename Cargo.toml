@@ -1,0 +1,5 @@
+[package]
+name = "saas-asc606-revenue-recognition"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
